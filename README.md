@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**ajitha77r-tech/ajitha77r-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ajitha Nayac Ravichandiran
 
-Here are some ideas to get you started:
+M.Sc. Synthetic Biology candidate at TU Darmstadt. Passionate about leveraging computational methods to engineer novel proteins and advance therapeutic discovery.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills & Interests
+- Molecular Dynamics Simulations
+- Machine Learning for Protein Engineering
+- Antibody Developability Prediction
+- Protein Thermal Stability Enhancement
+- Structural Ensemble Methods for Docking
+
+## Contact
+ajitha.ravichandiran@stud.tu-darmstadt.de
